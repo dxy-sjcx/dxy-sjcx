@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CV</title>
+  <script>
+    (function () {
+      var t = localStorage.getItem("theme");
+      if (!t && window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches) t = "dark";
+      if (t) document.documentElement.setAttribute("data-theme", t);
+    })();
+  </script>
+  <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body data-page="cv">
+  <header id="site-header" class="site-header"></header>
+
+  <main class="page-main">
+    <div class="container">
+      <div class="page-header">
+        <div class="page-header-row">
+          <div>
+            <h1 id="cv-name" class="page-title">Curriculum Vitae</h1>
+            <p id="cv-subtitle" class="page-subtitle"></p>
+          </div>
+          <div id="cv-actions" class="link-row no-print"></div>
+        </div>
+      </div>
+
+      <section class="section" style="padding-top: 8px;">
+        <div class="section-header">
+          <h2 class="section-title">Education</h2>
+        </div>
+        <div id="cv-education" class="timeline-list"></div>
+      </section>
+
+      <section class="section">
+        <div class="section-header">
+          <h2 class="section-title">Selected Research &amp; Projects</h2>
+        </div>
+        <div id="cv-Research" class="contrib-list"></div>
+      </section>
+
+      <section class="section">
+        <div class="section-header">
+          <h2 class="section-title">Skills</h2>
+        </div>
+        <div id="cv-skills" class="cv-grid"></div>
+      </section>
+
+      <section class="section">
+        <div class="section-header">
+          <h2 class="section-title">Honors &amp; Awards</h2>
+        </div>
+        <ul id="cv-honors" class="honors-list"></ul>
+      </section>
+    </div>
+  </main>
+
+  <footer id="site-footer" class="site-footer"></footer>
+
+  <script src="site-data.js"></script>
+  <script src="assets/js/app.js"></script>
+</body>
+</html>

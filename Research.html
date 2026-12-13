@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Research</title>
+  <script>
+    (function () {
+      var t = localStorage.getItem("theme");
+      if (!t && window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches) t = "dark";
+      if (t) document.documentElement.setAttribute("data-theme", t);
+    })();
+  </script>
+  <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body data-page="Research">
+  <header id="site-header" class="site-header"></header>
+
+  <main class="page-main">
+    <div class="container">
+      <div class="page-header">
+        <h1 class="page-title">Research &amp; Projects</h1>
+        <p class="page-subtitle">Something I have worked on.</p>
+      </div>
+
+      <div class="controls-row">
+        <div id="contrib-filters" class="filter-pills"></div>
+      </div>
+
+      <div id="all-Research" class="contrib-list"></div>
+    </div>
+  </main>
+
+  <footer id="site-footer" class="site-footer"></footer>
+
+  <script src="site-data.js"></script>
+  <script src="assets/js/app.js"></script>
+</body>
+</html>

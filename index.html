@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Personal Homepage</title>
+  <meta name="description" content="Personal homepage recording interesting thoughts, projects, and Research." />
+  <script>
+    (function () {
+      var t = localStorage.getItem("theme");
+      if (!t && window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches) t = "dark";
+      if (t) document.documentElement.setAttribute("data-theme", t);
+    })();
+  </script>
+  <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body data-page="home">
+  <header id="site-header" class="site-header"></header>
+
+  <main class="page-main">
+    <div class="container">
+      <section id="hero-section" class="hero" aria-label="About me"></section>
+
+      <section class="section" aria-labelledby="contrib-heading">
+        <div class="section-header">
+          <h2 id="contrib-heading" class="section-title">Selected Research &amp; Projects</h2>
+          <a class="section-link" href="Research.html">View all &rarr;</a>
+        </div>
+        <div id="featured-Research" class="contrib-list"></div>
+      </section>
+
+      <section class="section" aria-labelledby="notes-heading">
+        <div class="section-header">
+          <h2 id="notes-heading" class="section-title">Recent Notes</h2>
+          <a class="section-link" href="notes.html">All notes &rarr;</a>
+        </div>
+        <div id="recent-notes" class="notes-list"></div>
+      </section>
+
+      <section class="section" aria-labelledby="edu-heading">
+        <div class="section-header">
+          <h2 id="edu-heading" class="section-title">Education</h2>
+          <a class="section-link" href="cv.html">Full CV &rarr;</a>
+        </div>
+        <div id="home-education" class="timeline-list"></div>
+      </section>
+
+      <section class="section" aria-labelledby="honors-heading">
+        <div class="section-header">
+          <h2 id="honors-heading" class="section-title">Honors &amp; Awards</h2>
+        </div>
+        <ul id="home-honors" class="honors-list"></ul>
+      </section>
+    </div>
+  </main>
+
+  <footer id="site-footer" class="site-footer"></footer>
+
+  <script src="site-data.js"></script>
+  <script src="assets/js/app.js"></script>
+</body>
+</html>

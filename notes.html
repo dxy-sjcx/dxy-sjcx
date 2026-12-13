@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Notes</title>
+  <script>
+    (function () {
+      var t = localStorage.getItem("theme");
+      if (!t && window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches) t = "dark";
+      if (t) document.documentElement.setAttribute("data-theme", t);
+    })();
+  </script>
+  <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body data-page="notes">
+  <header id="site-header" class="site-header"></header>
+
+  <main class="page-main">
+    <div class="container">
+      <div class="page-header">
+        <h1 class="page-title">Notes &amp; Writings</h1>
+        <p class="page-subtitle">Interesting ideas, debugging logs, and things I learned along the way.</p>
+      </div>
+
+      <div class="controls-row">
+        <div id="notes-filters" class="filter-pills"></div>
+        <input id="notes-search" class="search-input" type="search" placeholder="Search notes..." aria-label="Search notes" />
+      </div>
+
+      <div id="all-notes" class="notes-list"></div>
+    </div>
+  </main>
+
+  <footer id="site-footer" class="site-footer"></footer>
+
+  <script src="site-data.js"></script>
+  <script src="assets/js/app.js"></script>
+</body>
+</html>
